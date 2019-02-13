@@ -1,0 +1,2 @@
+**Developer**
+As one of 2 developers in the team, my role is (in essence) to create code, such as controllers, views etc. for our project. I am also responsible for preservation of my code via GitHub commands like push, pull and sync. The code I develop shall be based on the designs that our Systems Analyst come up with, as I have delegated myself the role of creating the application aspect of our project.     
